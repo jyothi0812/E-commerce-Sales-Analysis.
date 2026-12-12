@@ -72,10 +72,10 @@ These findings help understand relationships between sales-related variables and
 
 I have prepared a PowerPoint presentation and recorded two videos explaining the project.
 
-- **EDA Presentation:** [View PowerPoint](Ecommerce_EDA_Presentation.pptx)
-- **Jupyter Notebook:** [View Notebook](Ecommerce.ipynb)
-- **Video Explanation – Part 1:** [Watch on LinkedIn](https://lnkd.in/p/ds9eateE)
-- **Video Explanation – Part 2:** [Watch on LinkedIn](https://lnkd.in/p/dk35Q6XbE)
+- **EDA Presentation:** (Ecommerce_EDA_Presentation.pptx)
+- **Jupyter Notebook:** (Ecommerce.ipynb)
+- **Video Explanation – Part 1:** (https://lnkd.in/p/ds9eateE)
+- **Video Explanation – Part 2:** (https://lnkd.in/p/dk35Q6XbE)
 
 ## Project Structure
 
@@ -119,5 +119,5 @@ This project helped explore E-commerce sales data, identify meaningful patterns 
 
 **Jyothi Tanneeru**
 
-- GitHub: [Add your GitHub Profile Link](https://github.com/jyothi0812)
-- LinkedIn: [Add your LinkedIn Profile Link](https://www.linkedin.com/in/tanneeru-jyothi/)
+- GitHub: (https://github.com/jyothi0812)
+- LinkedIn:(https://www.linkedin.com/in/tanneeru-jyothi/)
